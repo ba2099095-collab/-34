@@ -1,1 +1,36 @@
-1
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>سفرة | الأسر المنتجة لين بابك</title>
+  <meta name="description" content="اطلب أكل بيتي وحلويات وعطور وحرف يدوية من الأسر المنتجة مع تتبع مباشر للطلب.">
+  <meta name="theme-color" content="#0f7a4f">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/leaflet.css">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <!-- الشريط العلوي -->
+  <header class="topbar">
+    <div class="wrap bar">
+      <a href="#/" class="brand" aria-label="سفرة - الرئيسية"><span class="brand-mark">🍽️</span> سفرة</a>
+      <nav id="nav" class="nav"></nav>
+    </div>
+  </header>
+  <main id="app" class="wrap" aria-live="polite"></main>
+  <div id="cartbar"></div>
+  <!-- شريط التنقل السفلي الثابت -->
+  <nav id="bnav" class="bnav" aria-label="التنقل الرئيسي">
+    <a href="#/" data-r="" class="on"><span>🏠</span>الرئيسية</a>
+    <a href="#/search" data-r="search"><span>🔍</span>البحث</a>
+    <a href="#/orders" data-r="orders"><span>🧾</span>الطلبات</a>
+    <a href="#/account" data-r="account"><span>👤</span>حسابي</a>
+  </nav>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="/leaflet.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
